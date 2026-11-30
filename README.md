@@ -469,20 +469,6 @@ Before contributing:
 
 ---
 
-## 📄 License & Original Project Attribution
-
-This repository is based on **Delivery Plus**, an open-source project originally developed by [Delivery-Plus0](https://github.com/Delivery-Plus0/delivery-plus).
-
-- Original repository: https://github.com/Delivery-Plus0/delivery-plus
-- Original license: MIT License
-- Original source code and license notices should be preserved.
-
-This repository is a downloaded copy of the original project. Any modifications, extensions, or additional contributions should be documented separately.
-
-See the included `LICENSE` file for complete licensing terms.
-
----
-
 <p align="center">
   <b>Built around scalable architecture, asynchronous communication, and reliable delivery workflows.</b>
   <br/>
